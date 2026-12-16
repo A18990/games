@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Nunito', ui-sans-serif, system-ui, sans-serif;
+    background-color: #FFFDF7;
+    color: #2B1E1A;
+  }
+
+  .font-display {
+    font-family: 'Fredoka', 'Nunito', ui-sans-serif, system-ui, sans-serif;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+.cartoon-card {
+  border: 2.5px solid #2B1E1A;
+  border-radius: 1.25rem;
+  box-shadow: 0 5px 0 #2B1E1A;
+}
+
+.cartoon-card-soft {
+  border: 2px solid #2B1E1A;
+  border-radius: 1rem;
+  box-shadow: 0 3px 0 #2B1E1A;
+}
+
+.cartoon-btn {
+  border: 2.5px solid #2B1E1A;
+  box-shadow: 0 4px 0 #2B1E1A;
+  transition: transform 100ms ease, box-shadow 100ms ease, background-color 150ms ease;
+}
+
+.cartoon-btn:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #2B1E1A;
+}

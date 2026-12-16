@@ -1,0 +1,6 @@
+{
+  "name": "Critter Arcade",
+  "description": "Original 2D cartoon browser games with 8 chibi animal critters, Web Audio sound effects, and local high-score saves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
